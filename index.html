@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#101711" />
+  <title>AJ SMP | Mod Collection</title>
+  <link rel="stylesheet" href="aj_smp_mod_collection.css" />
+</head>
+<body>
+  <header class="wrap">
+    <div class="eyebrow"><span class="dot"></span> AJ SMP • FRIENDS EDITION</div>
+    <h1>Mod <span>Collection.</span></h1>
+    <p class="intro">
+      Everything you need to set up your client for our Minecraft SMP.
+      Choose the Minecraft version and Fabric loader that match the server,
+      then download the corresponding file from each project's official page.
+    </p>
+    <div class="server-strip">
+      <span class="pill">✦ Fabric client</span>
+      <span class="pill">✦ Client-side mods</span>
+      <span class="pill">✦ Pick your own compatible version</span>
+      <span class="pill">✦ Optional shaderpacks</span>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div class="section-head">
+      <div>
+        <h2>Required & Recommended downloads</h2>
+        <p>Open a project page, or download the latest Fabric release directly.</p>
+      </div>
+      <div class="count">07 COLLECTION ITEMS</div>
+    </div>
+
+    <div class="version-picker">
+      <div>
+        <label for="mc-version">Minecraft version (optional)</label>
+        <input id="mc-version" type="text" inputmode="text" placeholder="e.g. 26.4" autocomplete="off" />
+      </div>
+      <button id="apply-version" type="button">Apply version</button>
+      <button type="button" id="download-all-mods">⬇ Download All Mods</button>
+      <div id="download-status" role="status" aria-live="polite">Loading latest Fabric releases… Leave the version blank for the newest release overall, or enter your Minecraft version to find matching files.</div>
+    </div>
+
+    <section class="grid" aria-label="Minecraft mod collection">
+      <article class="card">
+        <div class="topline"><div><img src="/img/fabric-installer.jpg" height="32" width="auto" alt="Fabric Installer Icon"></div><span class="tag">Required • Loader</span></div>
+        <h3>Fabric Installer</h3>
+        <p class="desc">Installs the Fabric profile in the Minecraft Launcher. Choose the same Minecraft version as the SMP.</p>
+        <div class="meta"><span>Mod loader</span><span>Install first</span></div>
+        <div class="actions"><a class="btn secondary" href="https://fabricmc.net/use/installer/" target="_blank" rel="noopener noreferrer">Installer page ↗</a><a class="btn download" id="download-fabric-installer" href="#" aria-disabled="true">Loading latest…</a></div>
+      </article>
+
+      <article class="card">
+        <div class="topline"><div><img src="/img/fabric-api.png" height="32" width="32" alt="Fabric API Icon"> </div><span class="tag">Required • Library</span></div>
+        <h3>Fabric API</h3>
+        <p class="desc">A shared library required by many Fabric mods in this collection. Download the file matching your game version.</p>
+        <div class="meta"><span>Dependency</span><span>Fabric</span></div>
+        <div class="actions"><a class="btn secondary" href="https://www.curseforge.com/minecraft/mc-mods/fabric-api" target="_blank" rel="noopener noreferrer">View project ↗</a><a class="btn download" data-modrinth="fabric-api" href="#" aria-disabled="true">Loading latest…</a></div>
+      </article>
+
+      <article class="card">
+        <div class="topline"><div><img src="/img/sodium-icon.png" height="32" width="32" alt="Sodium Icon"> </div><span class="tag">Recommended • Performance</span></div>
+        <h3>Sodium</h3>
+        <p class="desc">Improves Minecraft's rendering performance and can help deliver smoother gameplay and higher FPS.</p>
+        <div class="meta"><span>Performance</span><span>Fabric</span></div>
+        <div class="actions"><a class="btn secondary" href="https://www.curseforge.com/minecraft/mc-mods/sodium" target="_blank" rel="noopener noreferrer">View project ↗</a><a class="btn download" data-modrinth="sodium" href="#" aria-disabled="true">Loading latest…</a></div>
+      </article>
+
+      <article class="card">
+        <div class="topline"><div style="border-radius: 15%;"><img src="/img/iris-shaders.png" height="32" width="32" alt="Iris Shaders Icon"> </div><span class="tag optional">Optional • Visuals</span></div>
+        <h3>Iris Shaders</h3>
+        <p class="desc">Adds shader-pack support. Pair it with a compatible shader pack for enhanced lighting, shadows and atmosphere.</p>
+        <div class="meta"><span>Shaders</span><span>Usually paired with Sodium</span></div>
+        <div class="actions"><a class="btn secondary" href="https://www.curseforge.com/minecraft/mc-mods/irisshaders" target="_blank" rel="noopener noreferrer">View project ↗</a><a class="btn download" data-modrinth="iris" href="#" aria-disabled="true">Loading latest…</a></div>
+      </article>
+
+      <article class="card">
+        <div class="topline"><div style="border-radius: 15%;"><img src="/img/lambdynamiclights.png" height="32" width="32" alt="LambDynamicLights Icon"> 
+        </div><span class="tag optional">Optional • Utility</span></div>
+        <h3>LambDynamicLights</h3>
+        <p class="desc">Adds dynamic lighting so light-emitting items, such as torches held in your hand, illuminate the area around you.</p>
+        <div class="meta"><span>Client-side</span><span>Fabric API</span></div>
+        <div class="actions"><a class="btn secondary" href="https://www.curseforge.com/minecraft/mc-mods/lambdynamiclights" target="_blank" rel="noopener noreferrer">View project ↗</a><a class="btn download" data-modrinth="lambdynamiclights" href="#" aria-disabled="true">Loading latest…</a></div>
+      </article>
+
+      <article class="card">
+        <div class="topline"><div style="border-radius: 15%;"><img src="/img/xaeros-worldmap.png" height="32" width="32" alt="Xaero's Minimap Icon"> </div><span class="tag">Recommended • Map</span></div>
+        <h3>Xaero's Minimap</h3>
+        <p class="desc">Shows a configurable minimap with nearby terrain, entities and waypoints while you explore the SMP.</p>
+        <div class="meta"><span>Client-side</span><span>Waypoints</span></div>
+        <div class="actions"><a class="btn secondary" href="https://www.curseforge.com/minecraft/mc-mods/xaeros-minimap" target="_blank" rel="noopener noreferrer">View project ↗</a><a class="btn download" data-modrinth="xaeros-minimap" href="#" aria-disabled="true">Loading latest…</a></div>
+      </article>
+
+      <article class="card">
+        <div class="topline"><div style="border-radius: 15%;"><img src="/img/xaeros-worldmap.png" height="32" width="32" alt="Xaero's World Map Icon"> </div><span class="tag">Recommended • Map</span></div>
+        <h3>Xaero's World Map</h3>
+        <p class="desc">Opens a full-screen map of the areas you have explored. Works alongside Xaero's Minimap.</p>
+        <div class="meta"><span>Client-side</span><span>Exploration map</span></div>
+        <div class="actions"><a class="btn secondary" href="https://www.curseforge.com/minecraft/mc-mods/xaeros-world-map" target="_blank" rel="noopener noreferrer">View project ↗</a><a class="btn download" data-modrinth="xaeros-world-map" href="#" aria-disabled="true">Loading latest…</a></div>
+      </article>
+    </section>
+
+    <!-- RECOMMENDED SHADERPACKS -->
+<section id="shaderpacks">
+
+    <div class="section-head">
+        <div>
+            <h2>Recommended Shaderpacks</h2>
+            <p>Give your Minecraft world a whole new atmosphere.</p>
+        </div>
+        <span class="count">4 Shaderpacks</span>
+    </div>
+
+    <div class="grid">
+
+        <!-- Complementary Reimagined -->
+        <article class="card">
+            <div class="topline">
+                <div class="icon">🌅</div>
+                <span class="tag">Recommended</span>
+            </div>
+            <h3>Complementary Reimagined</h3>
+            <p class="desc">
+                Stunning lighting, realistic shadows, beautiful skies and immersive visuals.
+            </p>
+            <div class="meta">
+                <span>Realistic</span>
+                <span>Customizable</span>
+            </div>
+            <div class="actions">
+                <a class="btn secondary" href="https://modrinth.com/shader/complementary-reimagined" target="_blank" rel="noopener noreferrer">Project ↗</a>
+                <a class="btn download" href="https://modrinth.com/shader/complementary-reimagined/versions" target="_blank" rel="noopener noreferrer" data-shader="complementary-reimagined">Download</a>
+            </div>
+        </article>
+
+        <!-- BSL Shaders -->
+        <article class="card">
+            <div class="topline">
+                <div class="icon">☀️</div>
+                <span class="tag">Popular</span>
+            </div>
+            <h3>BSL Shaders</h3>
+            <p class="desc">
+                Vibrant colours, soft shadows, realistic lighting and beautiful environmental effects.
+            </p>
+            <div class="meta">
+                <span>Vibrant</span>
+                <span>Realistic</span>
+            </div>
+            <div class="actions">
+                <a class="btn secondary" href="https://bitslablab.com/" target="_blank" rel="noopener noreferrer">Website ↗</a>
+                <a class="btn download" href="https://modrinth.com/shader/bsl-shaders/versions" target="_blank" rel="noopener noreferrer" data-shader="bsl-shaders">Download</a>
+            </div>
+        </article>
+
+        <!-- Sildur's Vibrant -->
+        <article class="card">
+            <div class="topline">
+                <div class="icon">🌈</div>
+                <span class="tag">Visuals</span>
+            </div>
+            <h3>Sildur's Vibrant Shaders</h3>
+            <p class="desc">
+                Colourful lighting, enhanced reflections and a vibrant Minecraft environment.
+            </p>
+            <div class="meta">
+                <span>Colourful</span>
+                <span>Multiple Presets</span>
+            </div>
+            <div class="actions">
+                <a class="btn secondary" href="https://sildurs-shaders.github.io/" target="_blank" rel="noopener noreferrer">Website ↗</a>
+                <a class="btn download" href="https://modrinth.com/shader/sildurs-vibrant-shaders/versions" target="_blank" rel="noopener noreferrer" data-shader="sildurs-vibrant-shaders">Download</a>
+            </div>
+        </article>
+
+        <!-- MakeUp Ultra Fast -->
+        <article class="card">
+            <div class="topline">
+                <div class="icon">⚡</div>
+                <span class="tag optional">Performance</span>
+            </div>
+            <h3>MakeUp Ultra Fast</h3>
+            <p class="desc">
+                Lightweight shaderpack offering enhanced visuals while prioritizing performance.
+            </p>
+            <div class="meta">
+                <span>Lightweight</span>
+                <span>Performance</span>
+            </div>
+            <div class="actions">
+                <a class="btn secondary" href="https://modrinth.com/shader/makeup-ultra-fast" target="_blank" rel="noopener noreferrer">Project ↗</a>
+                <a class="btn download" href="https://modrinth.com/shader/makeup-ultra-fast/versions" target="_blank" rel="noopener noreferrer" data-shader="makeup-ultra-fast">Download</a>
+            </div>
+        </article>
+
+    </div>
+</section>
+
+    <aside class="note">
+      <div>ⓘ</div>
+      <div>
+        <strong>Before joining the SMP</strong>
+        <p>These are client-side downloads: each player installs them in their own Fabric profile. Keep the Minecraft version and Fabric loader compatible with the server and with every mod. Direct-download buttons fetch the latest stable Fabric files from the projects' Modrinth releases; the project buttons still open CurseForge. Enter your Minecraft version above to filter the direct downloads. If you leave it blank, the newest Fabric release overall may target a newer Minecraft version. Iris and shader packs are optional; shader packs are downloaded separately. The server itself does not need these client-only mods.</p>
+      </div>
+    </aside>
+    
+  </main>
+
+  <footer class="wrap">AJ SMP • Mod collection for friends • Always check game-version compatibility before installing.</footer>
+
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+  <script src="script.js" defer></script>
+
+</body>
+</html>
