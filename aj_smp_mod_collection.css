@@ -14,7 +14,7 @@
 
 * {
     box-sizing: border-box;
-    cursor: url("/img/diamond-sword-cursor.png") 4 2, auto !important;
+    cursor: url("./img/diamond-sword-cursor.png") 4 2, auto !important;
 }
 
 body {
@@ -26,7 +26,7 @@ body {
 
     background:
         linear-gradient(rgba(3, 9, 22, .58), rgba(3, 9, 22, .68)),
-        url("/img/Twilight%20Valley%20with%20Nether%20Portal.png")
+        url("./img/Twilight%20Valley%20with%20Nether%20Portal.png")
         no-repeat fixed center / cover;
 }
 
